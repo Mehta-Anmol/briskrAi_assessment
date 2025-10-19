@@ -20,8 +20,6 @@
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
-    "sqlite3": "^5.1.7",
-    "zod": "^4.1.12",
-    "zod-to-json-schema": "^3.24.6"
+    "sqlite3": "^5.1.7"
   }
 }
