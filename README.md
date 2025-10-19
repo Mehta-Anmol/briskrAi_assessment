@@ -84,6 +84,41 @@ Server starts at:
 
 ##  API Endpoints
 
+### **POST /auth/register**
+
+Registers a new user and returns a JWT token upon success.
+
+###Request:
+```json
+{
+  "name": "Anmol Mehta",
+  "password": "securePassword123"
+}
+```
+###Response:
+```json
+{
+"user registeres successfully"
+}
+```
+
+### **POST /auth/login**
+Logs in an existing user and returns a JWT token.
+###Request:
+```json
+{
+  "name": "Anmol Mehta",
+  "password": "securePassword123"
+}
+```
+###Response:
+```json
+{
+"utoken" : "..."
+}
+```
+
+
 ### **POST /meetings**
 
 Accepts a meeting transcript and returns summary + action items.
